@@ -1,0 +1,205 @@
+{
+  "companies": [
+    {
+      "name": "1972 Fiber Core",
+      "type": "sub",
+      "to": "gdv@1972fibercore.com",
+      "cc": ""
+    },
+    {
+      "name": "A1 Broadband",
+      "type": "sub",
+      "to": "jquiles@a1broadband.com; georges@a1broadband.com",
+      "cc": ""
+    },
+    {
+      "name": "AG Quality Construction",
+      "type": "sub",
+      "to": "daniel@agqualityc.com; sara@agqualityc.com",
+      "cc": ""
+    },
+    {
+      "name": "AGN Undergrounds",
+      "type": "sub",
+      "to": "construction@agnundergrounds.com; office@agnundergrounds.com",
+      "cc": ""
+    },
+    {
+      "name": "Alpha Omega",
+      "type": "sub",
+      "to": "alphaomegadrilling@gmail.com",
+      "cc": ""
+    },
+    {
+      "name": "AMB Communications",
+      "type": "sub",
+      "to": "yoandy@ambcommunications.net",
+      "cc": ""
+    },
+    {
+      "name": "APT Communications",
+      "type": "sub",
+      "to": "eliel.frias@aptcomm.com; cflores@aptcomm.com; operations.itg@aptcomm.com",
+      "cc": "billing.itg@aptcomm.com"
+    },
+    {
+      "name": "ASM Utilities",
+      "type": "sub",
+      "to": "asmutilities25@gmail.com",
+      "cc": ""
+    },
+    {
+      "name": "Bicom",
+      "type": "sub",
+      "to": "",
+      "cc": ""
+    },
+    {
+      "name": "Brothers",
+      "type": "sub",
+      "to": "s.david@brotherscomm.com; c.whitehead@brotherscomm.com; mariana.a@brotherscomm.com; j.cordovilla@brotherscomm.com; brothersutilities@gmail.com",
+      "cc": ""
+    },
+    {
+      "name": "Digging D's Utilities",
+      "type": "sub",
+      "to": "ddufriend@digutility.com",
+      "cc": ""
+    },
+    {
+      "name": "DMC Boring",
+      "type": "sub",
+      "to": "mike@cottonwoodinvestments.com",
+      "cc": ""
+    },
+    {
+      "name": "Empire Cable",
+      "type": "sub",
+      "to": "ecuevas@empirecable.net",
+      "cc": ""
+    },
+    {
+      "name": "GN Systems",
+      "type": "sub",
+      "to": "brett@gnsystemsinc.com",
+      "cc": ""
+    },
+    {
+      "name": "GulfStream",
+      "type": "sub",
+      "to": "alexosko98@gmail.com",
+      "cc": ""
+    },
+    {
+      "name": "HAS Global",
+      "type": "sub",
+      "to": "humberto@hasglobalusa.com",
+      "cc": ""
+    },
+    {
+      "name": "HD Cable",
+      "type": "sub",
+      "to": "hdcable112020@outlook.com",
+      "cc": ""
+    },
+    {
+      "name": "In-House Team",
+      "type": "internal",
+      "to": "",
+      "cc": ""
+    },
+    {
+      "name": "KattleOne Communications",
+      "type": "sub",
+      "to": "kattleonellc@gmail.com; corbin@k-onecommunications.com; steven.skolny@k-onecommunications.com; craig.lewis@k-onecommunications.com; lauren@k-onecommunications.com; steven.goldbaum@k-onecommunications.com",
+      "cc": ""
+    },
+    {
+      "name": "Legant Livings",
+      "type": "sub",
+      "to": "massimog@legantlvgsllc.com",
+      "cc": ""
+    },
+    {
+      "name": "Lopez Underground",
+      "type": "sub",
+      "to": "atejadam91@gmail.com; lopezugcoordinator@gmail.com; lopezundergroundcablecorp@gmail.com; lopezundergroundcable@gmail.com",
+      "cc": ""
+    },
+    {
+      "name": "North Path Corp",
+      "type": "sub",
+      "to": "antonio.Northpath@gmail.com",
+      "cc": ""
+    },
+    {
+      "name": "OB Telecom",
+      "type": "sub",
+      "to": "obtelecom22@gmail.com",
+      "cc": ""
+    },
+    {
+      "name": "Optical Fiber Solutions",
+      "type": "sub",
+      "to": "opticalfibersolutions@gmail.com",
+      "cc": ""
+    },
+    {
+      "name": "Patriot Underground Contractors",
+      "type": "sub",
+      "to": "Scott@patriotugc.com",
+      "cc": ""
+    },
+    {
+      "name": "Power Connect",
+      "type": "sub",
+      "to": "lsantos@powerconnectusa.com; vitor@powerconnectusa.com; dsimao@powerconnectusa.com",
+      "cc": ""
+    },
+    {
+      "name": "Quinteros",
+      "type": "sub",
+      "to": "yonkidayli@icloud.com",
+      "cc": ""
+    },
+    {
+      "name": "R&F Underground Const.",
+      "type": "sub",
+      "to": "",
+      "cc": ""
+    },
+    {
+      "name": "Randy Utilities",
+      "type": "sub",
+      "to": "alejandroreyes0211@gmail.com",
+      "cc": ""
+    },
+    {
+      "name": "RDA Solutions",
+      "type": "sub",
+      "to": "yendri@rda.solutions",
+      "cc": ""
+    },
+    {
+      "name": "Restoring Pro",
+      "type": "sub",
+      "to": "ronaldbporto@gmail.com",
+      "cc": ""
+    },
+    {
+      "name": "Vito Service",
+      "type": "sub",
+      "to": "",
+      "cc": ""
+    },
+    {
+      "name": "YOSEP Aerial Star Corp",
+      "type": "sub",
+      "to": "",
+      "cc": ""
+    }
+  ],
+  "alwaysCc": "\"Joshua Wheatcroft\" <joshua.wheatcroft@itgcomm.com>; \"Carl Waters\" <carl.waters@itgcomm.com>; \"Richard Dixon\" <r.dixon@itgcomm.com>; \"Melissa Arruda\" <Melissa.Arruda@itgcomm.com>",
+  "signature": "",
+  "ts": 1798660000000
+}
